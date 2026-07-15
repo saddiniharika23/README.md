@@ -1,1 +1,1 @@
-# README.md
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=saddiniharika23\&theme=tokyonight\&background=0D1117\&ring=BB86FC\&fire=FF69B4\&currStreakLabel=00E5FF)](https://git.io/streak-stats)
